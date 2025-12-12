@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Demo Dashboard</h1>
+            <p class="subtitle">Interactive Web Application</p>
+        </header>
+
+        <div class="dashboard">
+            <div class="card">
+                <div class="card-header">
+                    <h2>Statistics</h2>
+                </div>
+                <div class="card-content">
+                    <div class="stat">
+                        <div class="stat-value" id="users">1,234</div>
+                        <div class="stat-label">Active Users</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value" id="revenue">$45,678</div>
+                        <div class="stat-label">Revenue</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value" id="orders">892</div>
+                        <div class="stat-label">Orders</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2>Tasks</h2>
+                </div>
+                <div class="card-content">
+                    <div class="task-list">
+                        <div class="task-item">
+                            <input type="checkbox" id="task1">
+                            <label for="task1">Complete project documentation</label>
+                        </div>
+                        <div class="task-item">
+                            <input type="checkbox" id="task2">
+                            <label for="task2">Review pull requests</label>
+                        </div>
+                        <div class="task-item">
+                            <input type="checkbox" id="task3">
+                            <label for="task3">Update dependencies</label>
+                        </div>
+                    </div>
+                    <button class="btn-primary" id="addTaskBtn">Add Task</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2>Color Theme</h2>
+                </div>
+                <div class="card-content">
+                    <div class="theme-selector">
+                        <button class="theme-btn" data-theme="blue">Blue</button>
+                        <button class="theme-btn" data-theme="green">Green</button>
+                        <button class="theme-btn" data-theme="purple">Purple</button>
+                        <button class="theme-btn" data-theme="orange">Orange</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2>Notifications</h2>
+                </div>
+                <div class="card-content">
+                    <div class="notification-list" id="notificationList">
+                        <div class="notification">System update scheduled</div>
+                        <div class="notification">New feature released</div>
+                        <div class="notification">Maintenance window tonight</div>
+                    </div>
+                    <button class="btn-secondary" id="clearNotificationsBtn">Clear All</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Built for Cursor Agent Demo</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
